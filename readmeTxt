@@ -1,0 +1,32 @@
+<!-- Package Installed listed below
+1. react router dom
+2. react icons
+3. tailwind-css
+
+
+
+to run the application
+1. "npm run dev" for only desktop view
+2. "npm run expense" for the mobile view and desktop view
+3.npm install react-smooth for smooth animation
+4.npm install react-scroll for smooth scroll in componets
+
+
+
+
+
+
+oAuth client id: 
+
+client id : 978030783777-fnvd2iqrgtnrvd778avighg6bo4hsopu.apps.googleusercontent.com 
+
+
+
+to access the .env file in the component use the import statment as 
+
+"import.meta.env"
+
+
+
+
+-->
