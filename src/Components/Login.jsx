@@ -30,7 +30,7 @@ function Login() {
       <div className="min-h-screen flex items-center justify-center back-login-img px-4">
         <div className="w-full max-w-md bg-white/10 backdrop-blur-sm rounded-2xl shadow-lg p-6 sm:p-8">
           <h2 className="text-2xl font-semibold text-center text-white mb-6">
-            Login
+            Login arun welcome to our site
           </h2>
           <form className="space-y-4" onSubmit={handleLogin}>
             <label className="text-white">Username</label>
